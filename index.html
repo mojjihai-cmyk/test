@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title"></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="screen-start" class="screen active">
+        <h1 data-i18n="start_title"></h1>
+        <p data-i18n="start_subtitle"></p>
+        <button id="btn-start" data-i18n="start_button"></button>
+        <div class="language-buttons">
+            <button type="button" data-lang="ko" data-i18n="lang_ko"></button>
+            <button type="button" data-lang="en" data-i18n="lang_en"></button>
+            <button type="button" data-lang="ja" data-i18n="lang_ja"></button>
+            <button type="button" data-lang="es" data-i18n="lang_es"></button>
+        </div>
+    </section>
+
+    <section id="screen-quiz" class="screen hidden">
+        <span id="progress-text"></span>
+        <div id="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+        <h2 id="question-text"></h2>
+        <div id="options"></div>
+    </section>
+
+    <section id="screen-result" class="screen hidden">
+        <canvas id="result-canvas" width="1080" height="1350"></canvas>
+        <div id="result-detail">
+            <h2 id="result-job-name"></h2>
+            <p id="result-job-nickname"></p>
+            <p id="result-job-desc"></p>
+            <h3 data-i18n="result_traits_title"></h3>
+            <ul id="result-traits"></ul>
+            <h3 data-i18n="result_match_title"></h3>
+            <p id="result-match-job"></p>
+        </div>
+        <div class="actions">
+            <button type="button" id="btn-save" data-i18n="result_save"></button>
+            <button type="button" id="btn-share" data-i18n="result_share"></button>
+            <button type="button" id="btn-retry" data-i18n="result_retry"></button>
+        </div>
+        <p id="share-status" class="status" role="status"></p>
+        <div class="language-buttons">
+            <button type="button" data-lang="ko" data-i18n="lang_ko"></button>
+            <button type="button" data-lang="en" data-i18n="lang_en"></button>
+            <button type="button" data-lang="ja" data-i18n="lang_ja"></button>
+            <button type="button" data-lang="es" data-i18n="lang_es"></button>
+        </div>
+    </section>
+
+    <script src="i18n.js"></script>
+    <script src="data/questions.js"></script>
+    <script src="data/jobs.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
